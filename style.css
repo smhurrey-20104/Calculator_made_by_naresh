@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(50deg, #f50d0d, #a53d3d, #000000);
+    height: 100vh;
+
+
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+}
+
+.screen div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.container {
+    background: transparent;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border: 1px solid #fff;
+    max-width: 600px;
+    margin: auto;
+}
+
+.screen input {
+    background: transparent;
+    color: #fff;
+    padding: 10px;
+    font-size: 26px;
+    border-radius: 8px;
+    width: 100%;
+    height: 60px;
+    text-align: right;
+    margin-bottom: 12px;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    font-size: 40px;
+}
+
+input::placeholder {
+    color: #fff;
+}
+
+button {
+    height: 100px;
+    border-radius: 50%;
+    margin: 10px;
+    box-shadow: 0 0 20px rgb(255, 201, 6);
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    animation: animate 1s ease-in-out infinite;
+}
+
+button:hover {
+    background: #4a1c1c;
+    color: #f5d4d4;
+    box-shadow: 0 0 20px rgb(138, 66, 238);
+    transform: scale(1.1);
+}
+
+button:active {
+    background: #4a1c1c;
+    color: #f5d4d4;
+    box-shadow: 0 0 20px rgb(138, 66, 238);
+    transform: scale(1.1);
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 480px) {
+    .container {
+        max-width: 80%;
+    }
+
+    .screen input {
+        height: 80px;
+        font-size: 25px;
+    }
+
+    .buttons {
+        height: 70px;
+        font-size: 25px;
+        margin: 10px;
+        border-radius: 40px;
+    }
+
+    body {
+        background: linear-gradient(30deg, #d8d1d1, #f50d0d, #060404, #060404, #004cff);
+    }
+}
